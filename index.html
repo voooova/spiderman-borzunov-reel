@@ -56,6 +56,7 @@ h1{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-weight:4
 .beat::before{content:"";position:absolute;left:-30px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--card-bg);border:2px solid var(--dot,var(--ink-soft));}
 .beat-head{display:flex;align-items:baseline;gap:10px;margin-bottom:9px;flex-wrap:wrap;}
 .tc{font:600 12px/1 ui-monospace,"SF Mono",Menlo,monospace;color:var(--dot,var(--ink-soft));font-variant-numeric:tabular-nums;white-space:nowrap;}
+.scenenum{font:700 10.5px/1 ui-monospace,monospace;color:var(--ink-soft);background:var(--rule);padding:3px 6px;border-radius:3px;}
 .beat-title{font-family:Georgia,"Iowan Old Style",serif;font-size:17px;font-weight:400;margin:0;}
 .tag{font:700 9.5px/1 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;padding:3px 7px;border-radius:3px;}
 .tag-live{background:color-mix(in srgb, var(--live) 18%, transparent);color:var(--live);}
@@ -108,7 +109,7 @@ h2{font-family:Georgia,serif;font-weight:400;font-size:20px;margin:0 0 16px;}
 <div class="wrap">
 
   <div class="masthead">
-    <p class="eyebrow">Сценарий · раскадровка · v4</p>
+    <p class="eyebrow">Сценарий · раскадровка · v5</p>
     <h1>Прощание Человека-паука</h1>
     <p class="logline">Пародия-трибьют на дубляж Алексея Борзунова («Человек-паук», 1994). Семь реплик — от шутки до личного — под наблюдением ожившего героя, который сперва отмахивается, потом молча слушает, а в финале прощается оригинальным голосом.</p>
     <div class="meta-row">
@@ -130,21 +131,21 @@ h2{font-family:Georgia,serif;font-weight:400;font-size:20px;margin:0 0 16px;}
   <div class="act-title">Акт I — <b>Завязка</b> (0:00–0:50)</div>
   <div class="rail">
     <div class="beat" style="--dot:var(--accent-cafe)">
-      <div class="beat-head"><span class="tc">0:00–0:15</span><h3 class="beat-title">Кафе</h3><span class="tag tag-live">живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 1</span><span class="tc">0:00–0:15</span><h3 class="beat-title">Кафе</h3><span class="tag tag-live">живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#3a2a1c"/><rect x="0" y="120" width="104" height="65" fill="#5b4028"/><circle cx="30" cy="128" r="9" fill="#f4ede0" opacity=".85"/><circle cx="52" cy="128" r="9" fill="#f4ede0" opacity=".85"/><circle cx="74" cy="128" r="9" fill="#f4ede0" opacity=".85"/></svg></div>
         <div class="beat-body"><span class="assoc">ordinary world</span><p>Ты, Лёша, Даня Бледный за столом — обычный треп.</p></div>
       </div>
     </div>
     <div class="beat" style="--dot:var(--accent-tv)">
-      <div class="beat-head"><span class="tc">0:15–0:30</span><h3 class="beat-title">Заставка на фоне</h3><span class="tag tag-live">живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 2</span><span class="tc">0:15–0:30</span><h3 class="beat-title">Заставка на фоне</h3><span class="tag tag-live">живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#0e1b24"/><rect x="14" y="55" width="76" height="55" rx="4" fill="#3d6a8a"/><rect x="20" y="61" width="64" height="43" fill="#8fb8cf" opacity=".55"/></svg></div>
         <div class="beat-body"><span class="assoc">инициирующее событие</span><p>Играет музыка заставки, на фоне начинается «Человек-паук» 1994, дубляж Борзунова.</p></div>
       </div>
     </div>
     <div class="beat" style="--dot:var(--accent-tv)">
-      <div class="beat-head"><span class="tc">0:30–0:50</span><h3 class="beat-title">Реплика 1 — пародия</h3><span class="tag tag-live">живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 3</span><span class="tc">0:30–0:50</span><h3 class="beat-title">Реплика 1 — пародия</h3><span class="tag tag-live">живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#3a2a1c"/><path d="M52 64 q22 8 22 26 q0 10 -10 10 l-4 8 -4 -8 q-4 0 -4 -10 z" fill="#f4ede0" opacity=".8"/></svg></div>
         <div class="beat-body"><span class="assoc">хук · настоящий приятный голос</span><p>Ты или Лёша пародируете интонацию Борзунова — все понимают, что настоящий голос ещё приятнее.</p><p class="line">«Ну чё как, ребят?»</p></div>
@@ -155,49 +156,49 @@ h2{font-family:Georgia,serif;font-weight:400;font-size:20px;margin:0 0 16px;}
   <div class="act-title">Акт II — <b>Три цитаты, три реакции</b> (0:50–1:55)</div>
   <div class="rail">
     <div class="beat" style="--dot:var(--accent-cafe)">
-      <div class="beat-head"><span class="tc">0:50–1:05</span><h3 class="beat-title">Реплика 2 — Даня</h3><span class="tag tag-live">живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 4</span><span class="tc">0:50–1:05</span><h3 class="beat-title">Реплика 2 — Даня</h3><span class="tag tag-live">живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#5b4028"/><circle cx="52" cy="95" r="20" fill="#f4ede0" opacity=".22"/></svg></div>
         <div class="beat-body"><span class="assoc">setup игры</span><p>Даня кидает цитату из мультика как шутку.</p></div>
       </div>
     </div>
     <div class="beat" style="--dot:var(--accent-crt)">
-      <div class="beat-head"><span class="tc">1:05–1:15</span><h3 class="beat-title">Реакция 1/3</h3><span class="tag tag-ai">AI · крупный план ТВ</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 5</span><span class="tc">1:05–1:15</span><h3 class="beat-title">Реакция 1/3</h3><span class="tag tag-ai">AI · крупный план ТВ</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#050c11"/><ellipse cx="52" cy="82" rx="40" ry="46" fill="#2f4d63" opacity=".75"/></svg></div>
         <div class="beat-body"><span class="assoc">rule of three · шаг 1</span><p>Человек-паук поворачивается на голос, смотрит — коротко.</p></div>
       </div>
     </div>
     <div class="beat" style="--dot:var(--accent-cafe)">
-      <div class="beat-head"><span class="tc">1:15–1:25</span><h3 class="beat-title">Реплика 3 — ты</h3><span class="tag tag-live">живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 6</span><span class="tc">1:15–1:25</span><h3 class="beat-title">Реплика 3 — ты</h3><span class="tag tag-live">живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#5b4028"/><circle cx="35" cy="95" r="18" fill="#f4ede0" opacity=".2"/></svg></div>
         <div class="beat-body"><span class="assoc">эскалация</span><p>Ты кидаешь следующую цитату.</p></div>
       </div>
     </div>
     <div class="beat" style="--dot:var(--accent-crt)">
-      <div class="beat-head"><span class="tc">1:25–1:33</span><h3 class="beat-title">Реакция 2/3</h3><span class="tag tag-ai">AI</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 7</span><span class="tc">1:25–1:33</span><h3 class="beat-title">Реакция 2/3</h3><span class="tag tag-ai">AI</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#050c11"/><ellipse cx="52" cy="82" rx="40" ry="46" fill="#2f4d63" opacity=".85"/></svg></div>
         <div class="beat-body"><span class="assoc">rule of three · шаг 2</span><p>Смотрит снова, чуть дольше.</p></div>
       </div>
     </div>
     <div class="beat" style="--dot:var(--accent-cafe)">
-      <div class="beat-head"><span class="tc">1:33–1:43</span><h3 class="beat-title">Реплика 4 — Лёша</h3><span class="tag tag-live">живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 8</span><span class="tc">1:33–1:43</span><h3 class="beat-title">Реплика 4 — Лёша</h3><span class="tag tag-live">живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#5b4028"/><circle cx="70" cy="95" r="18" fill="#f4ede0" opacity=".2"/></svg></div>
         <div class="beat-body"><span class="assoc">пик игры</span><p>Лёша кидает третью цитату — самая дерзкая.</p></div>
       </div>
     </div>
     <div class="beat" style="--dot:var(--accent-crt)">
-      <div class="beat-head"><span class="tc">1:43–1:55</span><h3 class="beat-title">Реакция 3/3 — забил</h3><span class="tag tag-ai">AI</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 9</span><span class="tc">1:43–1:55</span><h3 class="beat-title">Реакция 3/3 — забил</h3><span class="tag tag-ai">AI</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#050c11"/><ellipse cx="52" cy="82" rx="40" ry="46" fill="#2f4d63"/><circle cx="42" cy="76" r="5" fill="#e7f1f7" opacity=".4"/><circle cx="64" cy="76" r="5" fill="#e7f1f7" opacity=".4"/></svg></div>
         <div class="beat-body"><span class="assoc">value: раздражение → безразличие</span><p>После третьей реакции — паук решает, что над ним просто прикалываются и не уважают. Машет рукой, отворачивается.</p><p class="line">«Ну и ладно, пусть играются».</p></div>
       </div>
     </div>
     <div class="beat" style="--dot:var(--accent-cafe)">
-      <div class="beat-head"><span class="tc">1:55–2:05</span><h3 class="beat-title">Друзья не унимаются</h3><span class="tag tag-live">живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 10</span><span class="tc">1:55–2:05</span><h3 class="beat-title">Друзья не унимаются</h3><span class="tag tag-live">живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#5b4028"/></svg></div>
         <div class="beat-body"><span class="assoc">оставлены глухи к его реакции</span><p>Вы трое даже не замечаете, что он обиделся, — продолжаете прикалываться.</p></div>
@@ -208,28 +209,28 @@ h2{font-family:Georgia,serif;font-weight:400;font-size:20px;margin:0 0 16px;}
   <div class="act-title">Акт III — <b>Личное</b> (2:05–2:55)</div>
   <div class="rail">
     <div class="beat" style="--dot:var(--accent-street)">
-      <div class="beat-head"><span class="tc">2:05–2:20</span><h3 class="beat-title">Реплика 5 — важная</h3><span class="tag tag-live">живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 11</span><span class="tc">2:05–2:20</span><h3 class="beat-title">Реплика 5 — важная</h3><span class="tag tag-live">живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#4a5a3e"/></svg></div>
         <div class="beat-body"><span class="assoc">value: шутка → откровенность</span><p>Кто-то говорит первую по-настоящему личную фразу — тон тише.</p></div>
       </div>
     </div>
     <div class="beat" style="--dot:var(--accent-street)">
-      <div class="beat-head"><span class="tc">2:20–2:35</span><h3 class="beat-title">Реплика 6 — личное продолжается</h3><span class="tag tag-live">живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 12</span><span class="tc">2:20–2:35</span><h3 class="beat-title">Реплика 6 — личное продолжается</h3><span class="tag tag-live">живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#3d4a34"/></svg></div>
         <div class="beat-body"><span class="assoc">ещё тише</span><p>Вторая личная фраза о настоящих проблемах — уже совсем не игра.</p></div>
       </div>
     </div>
     <div class="beat" style="--dot:var(--accent-street)">
-      <div class="beat-head"><span class="tc">2:35–2:45</span><h3 class="beat-title">Реплика 7 — цитата, но всерьёз</h3><span class="tag tag-live">живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 13</span><span class="tc">2:35–2:45</span><h3 class="beat-title">Реплика 7 — цитата, но всерьёз</h3><span class="tag tag-live">живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#2f3c2a"/></svg></div>
         <div class="beat-body"><span class="assoc">peripety · та же фраза, другой смысл</span><p>Кто-то повторяет цитату из мультика — но теперь без шутки, искренне.</p></div>
       </div>
     </div>
     <div class="beat" style="--dot:var(--accent-crt)">
-      <div class="beat-head"><span class="tc">2:45–2:55</span><h3 class="beat-title">Он смотрит — по-настоящему</h3><span class="tag tag-ai">AI</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 14</span><span class="tc">2:45–2:55</span><h3 class="beat-title">Он смотрит — по-настоящему</h3><span class="tag tag-ai">AI</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#2a3a2e"/><rect x="14" y="70" width="76" height="50" rx="4" fill="#3d6a8a" opacity=".85"/></svg></div>
         <div class="beat-body"><span class="assoc">anagnorisis · тишина</span><p>Пауза. Все затихают. Человек-паук снова смотрит на них — но теперь молча, без слов, по-настоящему.</p></div>
@@ -240,14 +241,14 @@ h2{font-family:Georgia,serif;font-weight:400;font-size:20px;margin:0 0 16px;}
   <div class="act-title">Акт IV — <b>Разрядка и уход</b> (2:55–3:15)</div>
   <div class="rail">
     <div class="beat" style="--dot:var(--accent-sunset)">
-      <div class="beat-head"><span class="tc">2:55–3:05</span><h3 class="beat-title">«Дядя Бэн»</h3><span class="tag tag-live">живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 15</span><span class="tc">2:55–3:05</span><h3 class="beat-title">«Дядя Бэн»</h3><span class="tag tag-live">живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#5b4028"/></svg></div>
         <div class="beat-body"><span class="assoc">разрядка тишины</span><p>Кто-то ломает молчание: «Ладно, как говорит Человек-паук — с большой силой приходит большая ответственность. Дядя Бэн». Все смеются.</p></div>
       </div>
     </div>
     <div class="beat" style="--dot:var(--accent-sunset)">
-      <div class="beat-head"><span class="tc">3:05–3:15</span><h3 class="beat-title">Идут на улицу</h3><span class="tag tag-live">живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 16</span><span class="tc">3:05–3:15</span><h3 class="beat-title">Идут на улицу</h3><span class="tag tag-live">живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#6b7a5a"/></svg></div>
         <div class="beat-body"><span class="assoc">переход</span><p>Встают, выходят из кафе.</p></div>
@@ -258,21 +259,21 @@ h2{font-family:Georgia,serif;font-weight:400;font-size:20px;margin:0 0 16px;}
   <div class="act-title">Акт V — <b>Развязка</b> (3:15–3:50)</div>
   <div class="rail">
     <div class="beat" style="--dot:var(--accent-sunset)">
-      <div class="beat-head"><span class="tc">3:15–3:30</span><h3 class="beat-title">Финальная фраза — оригинальным голосом</h3><span class="tag tag-ai">AI/архив</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 17</span><span class="tc">3:15–3:30</span><h3 class="beat-title">Финальная фраза — оригинальным голосом</h3><span class="tag tag-ai">AI/архив</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><rect width="104" height="185" fill="#0e1b24"/><rect x="14" y="55" width="76" height="55" rx="4" fill="#3d6a8a"/></svg></div>
         <div class="beat-body"><span class="assoc">благословение</span><p>Голосом Борзунова — оригинальная архивная реплика.</p><p class="line">«Ребята, ну — есть на кого надеяться. Этому городу уже есть герои.» <span class="draft">(черновая формулировка, ты сам ещё подбираешь точные слова — см. вопрос 2)</span></p></div>
       </div>
     </div>
     <div class="beat" style="--dot:var(--accent-sunset)">
-      <div class="beat-head"><span class="tc">3:30–3:40</span><h3 class="beat-title">Небо открывается</h3><span class="tag tag-live">живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 18</span><span class="tc">3:30–3:40</span><h3 class="beat-title">Небо открывается</h3><span class="tag tag-live">живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b7a5a"/><stop offset="1" stop-color="#c9d3a8"/></linearGradient></defs><rect width="104" height="185" fill="url(#g1)"/><circle cx="30" cy="45" r="16" fill="#fff" opacity=".25"/></svg></div>
         <div class="beat-body"><span class="assoc">callback погоды</span><p>Идёте по улице, небо открывается светом.</p></div>
       </div>
     </div>
     <div class="beat punch" style="--dot:var(--accent-punch)">
-      <div class="beat-head"><span class="tc">3:40–3:50</span><h3 class="beat-title">Кульминация и тёплый финал</h3><span class="tag tag-ai">AI VFX + живое</span></div>
+      <div class="beat-head"><span class="scenenum">Сцена 19</span><span class="tc">3:40–3:50</span><h3 class="beat-title">Кульминация и тёплый финал</h3><span class="tag tag-ai">AI VFX + живое</span></div>
       <div class="beat-card">
         <div class="sketch"><svg viewBox="0 0 104 185" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c15a2e"/><stop offset="1" stop-color="#f2c98a"/></linearGradient></defs><rect width="104" height="185" fill="url(#g2)"/><path d="M20 150 Q40 90 60 130 T90 60" stroke="#fff" stroke-width="1.5" fill="none" opacity=".6"/></svg></div>
         <div class="beat-body"><span class="assoc">climax → button</span><p>Человек-паук летит к зданию и исчезает в закате. Вы трое дурачитесь, жизнь продолжается.</p></div>
@@ -292,22 +293,20 @@ h2{font-family:Georgia,serif;font-weight:400;font-size:20px;margin:0 0 16px;}
     <table>
       <tr><th>#</th><th>Пункт</th><th>Статус</th></tr>
       <tr><td class="ridernum">01</td><td>Актёры: ты, Лёша, Даня Бледный</td><td>уточнить точные имена</td></tr>
-      <tr><td class="ridernum">02</td><td>Порядок реплик 2–4 (кто первый — Даня/ты/Лёша)</td><td>в голосовых 2 разных порядка — вопрос 1</td></tr>
+      <tr><td class="ridernum">02</td><td>Порядок реплик 2–4 (Даня/ты/Лёша)</td><td>не важно, любой порядок ок</td></tr>
       <tr><td class="ridernum">03</td><td>7 конкретных реплик (3 цитаты-шутки + 2 личные + 1 цитата всерьёз + пародия)</td><td>тексты реплик — твои, не сочиняю за тебя</td></tr>
-      <tr><td class="ridernum">04</td><td>Финальная архивная фраза Борзунова</td><td>формулировка ещё в работе — вопрос 2</td></tr>
+      <tr><td class="ridernum">04</td><td>Финальная архивная фраза Борзунова</td><td>пример-ориентир на странице, не критично</td></tr>
       <tr><td class="ridernum">05</td><td>Локация 1 — кафе с ТВ/монитором</td><td>найти/договориться</td></tr>
       <tr><td class="ridernum">06</td><td>Локация 2 — улица для перехода погоды</td><td>2 захода или цветокор</td></tr>
       <tr><td class="ridernum">07</td><td>Исходник — клип «Человек-паук» 1994 + тема Spider-Man 1967</td><td>найти видео/аудио фрагмент</td></tr>
       <tr><td class="ridernum">08</td><td>AI-монтаж: 3 коротких реакции + финальный крупный план + VFX-выход</td><td>~20-25%, поверх готового живого монтажа</td></tr>
-      <tr><td class="ridernum">09</td><td>Концепт-картинки по сценам для сайта</td><td>см. заметку про AI-картинки ниже</td></tr>
+      <tr><td class="ridernum">09</td><td>Концепт-картинки по сценам для сайта</td><td>Вова рисует сам (бесплатный генератор), присылает по номеру сцены</td></tr>
     </table>
   </section>
 
   <section class="notice">
     <h2>Про картинки для раскадровки</h2>
-    <p>Проверил генерацию через Higgsfield (то, что просил) — на аккаунте <b>0 кредитов, бесплатный план</b>, генерировать сейчас нечем. Картинка в разрешении 1k стоит ~2 кредита — на 12–15 сцен нужно ~25–30 кредитов, это either докупить пакет кредитов, either на нём же попробовать бесплатный триал.</p>
-    <p>Пока вместо фото — оставил свои схематичные эскизы (простые формы/цвета, отражают композицию кадра). Тащить реальные кадры Человека-паука из интернета в публичный репозиторий не стал — это чужой копирайт Marvel, для черновика внутри студии нормально, но на публичной GitHub-странице надёжнее держать нейтральные скетчи или загружать референсы приватно у себя на телефоне/в заметках, а не хостить их здесь.</p>
-    <p>Если топнешь кредиты (или скажешь — начнём бесплатный триал) — сгенерирую 12-15 концепт-картинок по каждой сцене и вставлю прямо в сайт.</p>
+    <p>Пока без AI-генерации — ты сам найдёшь бесплатный генератор и дорисуешь. Каждая карточка сцены теперь помечена номером («Сцена 1»…«Сцена 19», см. слева от таймкода) — просто скинь мне фото/картинку с номером сцены, и я вставлю её в карточку вместо схематичного эскиза.</p>
   </section>
 
   <section class="resolved">
@@ -316,17 +315,10 @@ h2{font-family:Georgia,serif;font-weight:400;font-size:20px;margin:0 0 16px;}
       <li><b>Точная механика акта II</b> — 3 цитаты-шутки с 3 реакциями (rule of three), паук решает, что над ним издеваются и отворачивается, друзья не замечают.</li>
       <li><b>Акт III</b> — 2 личные реплики + возврат к той же цитате, но всерьёз → он снова смотрит, теперь молча и по-настоящему (anagnorisis).</li>
       <li><b>Разрядка</b> — шутка про Дядю Бэна снимает напряжение перед уходом на улицу.</li>
-      <li><b>Финал</b> — архивный голос Борзунова, формулировка ещё черновая (ты сам её подбираешь вслух).</li>
+      <li><b>Финал</b> — архивный голос Борзунова, формулировка ещё черновая (ты сам её подбираешь вслух) — оставлена как пример-ориентир, не критично для съёмки.</li>
+      <li><b>Порядок реплик 2–4 (Даня/ты/Лёша)</b> — не принципиально, любой порядок работает.</li>
+      <li><b>Картинки по сценам</b> — Higgsfield не трогаем, ты сам дорисуешь через бесплатный генератор и пришлёшь по номеру сцены.</li>
     </ul>
-  </section>
-
-  <section class="questions">
-    <h2>Что ещё нужно</h2>
-    <ol>
-      <li><b>Вопрос 1 — порядок реплик 2–4</b>В одном голосовом порядок «Даня → ты → Лёша», в другом — «ты → Лёша → Даня». Какой верный?</li>
-      <li><b>Вопрос 2 — финальная фраза</b>Ты вслух перебирал варианты («есть на кого надеяться» / «этому городу уже есть герои») — зафиксировать один, или это решится на монтаже по факту?</li>
-      <li><b>Вопрос 3 — картинки</b>Топнуть кредиты Higgsfield сейчас (~2 кредита/картинка), или подождать?</li>
-    </ol>
   </section>
 
 </div>
